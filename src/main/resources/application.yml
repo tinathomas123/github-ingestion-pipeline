@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+github:
+  repo-owner: spring-projects   # change to any public repo owner you like
+  repo-name: spring-boot        # change to any public repo name you like
+  token: ${GITHUB_TOKEN:}       # optional - raises rate limit from 60/hr to 5000/hr
+
+aws:
+  sqs:
+    queue-url: ${SQS_QUEUE_URL}        # output of scripts/setup-aws-resources.sh
+    dlq-url: ${SQS_DLQ_URL}            # output of scripts/setup-aws-resources.sh
+  dynamodb:
+    table-name: ${DYNAMODB_TABLE_NAME:github-ingested-events}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics
+
+logging:
+  level:
+    com.christine.ingestion: INFO
+  file:
+    name: logs/github-ingestion.log
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 7
+      total-size-cap: 100MB

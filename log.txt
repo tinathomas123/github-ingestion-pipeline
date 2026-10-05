@@ -1,0 +1,202 @@
+MINGW support requires --add-opens java.base/java.lang=ALL-UNNAMED
+MINGW support requires --add-opens java.base/java.lang=ALL-UNNAMED
+[INFO] Scanning for projects...
+[INFO]
+[INFO] --------------< com.christine:github-ingestion-pipeline >---------------
+[INFO] Building github-ingestion-pipeline 0.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] >>> spring-boot:3.3.4:run (default-cli) > test-compile @ github-ingestion-pipeline >>>
+[INFO]
+[INFO] --- resources:3.3.1:resources (default-resources) @ github-ingestion-pipeline ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO]
+[INFO] --- compiler:3.13.0:compile (default-compile) @ github-ingestion-pipeline ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO]
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ github-ingestion-pipeline ---
+[INFO] skip non existing resourceDirectory C:\Users\chris\Documents\private\github-ingestion-pipeline\src\test\resources
+[INFO]
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ github-ingestion-pipeline ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO]
+[INFO] <<< spring-boot:3.3.4:run (default-cli) < test-compile @ github-ingestion-pipeline <<<
+[INFO]
+[INFO]
+[INFO] --- spring-boot:3.3.4:run (default-cli) @ github-ingestion-pipeline ---
+[INFO] Attaching agents: []
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-10-04T10:28:09.605+11:00  INFO 12132 --- [           main] c.c.ingestion.IngestionApplication       : Starting IngestionApplication using Java 22.0.2 with PID 12132 (C:\Users\chris\Documents\private\github-ingestion-pipeline\target\classes started by chris in C:\Users\chris\Documents\private\github-ingestion-pipeline)
+2026-10-04T10:28:09.605+11:00  INFO 12132 --- [           main] c.c.ingestion.IngestionApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-10-04T10:28:10.459+11:00  INFO 12132 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-10-04T10:28:10.476+11:00  INFO 12132 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-10-04T10:28:10.476+11:00  INFO 12132 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-10-04T10:28:10.543+11:00  INFO 12132 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-10-04T10:28:10.554+11:00  INFO 12132 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 899 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-10-04T10:28:11.587+11:00  INFO 12132 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-10-04T10:28:11.632+11:00  INFO 12132 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-10-04T10:28:11.648+11:00  INFO 12132 --- [           main] c.c.ingestion.IngestionApplication       : Started IngestionApplication in 2.458 seconds (process running for 2.747)
+2026-10-04T10:28:34.108+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.github.GitHubClient        : Polled 30 event(s) from spring-projects/spring-boot
+2026-10-04T10:28:34.510+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362200122 (ForkEvent) to queue
+2026-10-04T10:28:34.593+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362190125 (ForkEvent) to queue
+2026-10-04T10:28:34.624+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16361616344 (ForkEvent) to queue
+2026-10-04T10:28:34.673+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16361190603 (ForkEvent) to queue
+2026-10-04T10:28:34.708+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16360597963 (ForkEvent) to queue
+2026-10-04T10:28:34.723+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359680416 (ForkEvent) to queue
+2026-10-04T10:28:34.766+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359379507 (ForkEvent) to queue
+2026-10-04T10:28:34.787+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359116831 (ForkEvent) to queue
+2026-10-04T10:28:35.009+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358875790 (ForkEvent) to queue
+2026-10-04T10:28:35.050+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358800018 (ForkEvent) to queue
+2026-10-04T10:28:35.085+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358628021 (ForkEvent) to queue
+2026-10-04T10:28:35.109+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358612326 (ForkEvent) to queue
+2026-10-04T10:28:35.142+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358307679 (ForkEvent) to queue
+2026-10-04T10:28:35.158+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16357307627 (WatchEvent) to queue
+2026-10-04T10:28:35.207+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356754183 (ForkEvent) to queue
+2026-10-04T10:28:35.241+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356687713 (ForkEvent) to queue
+2026-10-04T10:28:35.276+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356576654 (ForkEvent) to queue
+2026-10-04T10:28:35.309+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355794939 (ForkEvent) to queue
+2026-10-04T10:28:35.342+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355650123 (ForkEvent) to queue
+2026-10-04T10:28:35.374+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355522738 (ForkEvent) to queue
+2026-10-04T10:28:35.409+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355272931 (ForkEvent) to queue
+2026-10-04T10:28:35.458+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16354627158 (ForkEvent) to queue
+2026-10-04T10:28:35.512+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16353965382 (ForkEvent) to queue
+2026-10-04T10:28:35.547+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16353827573 (ForkEvent) to queue
+2026-10-04T10:28:35.573+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16352523704 (ForkEvent) to queue
+2026-10-04T10:28:35.825+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349973331 (IssuesEvent) to queue
+2026-10-04T10:28:35.878+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349610999 (PullRequestEvent) to queue
+2026-10-04T10:28:35.913+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349557107 (PullRequestEvent) to queue
+2026-10-04T10:28:35.966+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349158240 (ForkEvent) to queue
+2026-10-04T10:28:35.990+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16348999778 (WatchEvent) to queue
+2026-10-04T10:41:16.988+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.github.GitHubClient        : Polled 30 event(s) from spring-projects/spring-boot
+2026-10-04T10:41:17.171+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362813603 (ForkEvent) to queue
+2026-10-04T10:41:17.212+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362200122 (ForkEvent) to queue
+2026-10-04T10:41:17.239+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362190125 (ForkEvent) to queue
+2026-10-04T10:41:17.271+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16361616344 (ForkEvent) to queue
+2026-10-04T10:41:17.321+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16361190603 (ForkEvent) to queue
+2026-10-04T10:41:17.373+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16360597963 (ForkEvent) to queue
+2026-10-04T10:41:17.404+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359680416 (ForkEvent) to queue
+2026-10-04T10:41:17.438+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359379507 (ForkEvent) to queue
+2026-10-04T10:41:17.480+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359116831 (ForkEvent) to queue
+2026-10-04T10:41:17.506+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358875790 (ForkEvent) to queue
+2026-10-04T10:41:17.537+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358800018 (ForkEvent) to queue
+2026-10-04T10:41:17.569+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358628021 (ForkEvent) to queue
+2026-10-04T10:41:17.652+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358612326 (ForkEvent) to queue
+2026-10-04T10:41:17.673+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358307679 (ForkEvent) to queue
+2026-10-04T10:41:17.704+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16357307627 (WatchEvent) to queue
+2026-10-04T10:41:17.772+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356754183 (ForkEvent) to queue
+2026-10-04T10:41:17.806+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356687713 (ForkEvent) to queue
+2026-10-04T10:41:17.841+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356576654 (ForkEvent) to queue
+2026-10-04T10:41:17.871+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355794939 (ForkEvent) to queue
+2026-10-04T10:41:17.907+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355650123 (ForkEvent) to queue
+2026-10-04T10:41:17.938+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355522738 (ForkEvent) to queue
+2026-10-04T10:41:17.975+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355272931 (ForkEvent) to queue
+2026-10-04T10:41:18.012+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16354627158 (ForkEvent) to queue
+2026-10-04T10:41:18.042+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16353965382 (ForkEvent) to queue
+2026-10-04T10:41:18.054+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16353827573 (ForkEvent) to queue
+2026-10-04T10:41:18.115+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16352523704 (ForkEvent) to queue
+2026-10-04T10:41:18.138+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349973331 (IssuesEvent) to queue
+2026-10-04T10:41:18.172+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349610999 (PullRequestEvent) to queue
+2026-10-04T10:41:18.205+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349557107 (PullRequestEvent) to queue
+2026-10-04T10:41:18.239+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349158240 (ForkEvent) to queue
+2026-10-04T10:41:20.702+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16362190125 - already ingested, skipping
+2026-10-04T10:41:20.786+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358612326 - already ingested, skipping
+2026-10-04T10:41:20.854+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358307679 - already ingested, skipping
+2026-10-04T10:41:20.940+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355794939 - already ingested, skipping
+2026-10-04T10:41:21.056+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16353965382 - already ingested, skipping
+2026-10-04T10:41:21.157+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16349610999 - already ingested, skipping
+2026-10-04T10:41:26.372+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16360597963 - already ingested, skipping
+2026-10-04T10:41:26.538+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16359680416 - already ingested, skipping
+2026-10-04T10:41:26.620+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358875790 - already ingested, skipping
+2026-10-04T10:41:26.872+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358628021 - already ingested, skipping
+2026-10-04T10:41:27.057+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16356754183 - already ingested, skipping
+2026-10-04T10:41:32.272+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16361190603 - already ingested, skipping
+2026-10-04T10:41:32.387+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16354627158 - already ingested, skipping
+2026-10-04T10:41:32.504+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16353827573 - already ingested, skipping
+2026-10-04T10:41:32.572+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16349557107 - already ingested, skipping
+2026-10-04T10:41:37.804+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16357307627 - already ingested, skipping
+2026-10-04T10:41:37.920+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16356687713 - already ingested, skipping
+2026-10-04T10:41:37.987+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16356576654 - already ingested, skipping
+2026-10-04T10:41:43.281+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16362200122 - already ingested, skipping
+2026-10-04T10:41:43.404+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16361616344 - already ingested, skipping
+2026-10-04T10:41:43.505+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16359116831 - already ingested, skipping
+2026-10-04T10:41:43.623+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358800018 - already ingested, skipping
+2026-10-04T10:41:43.738+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16352523704 - already ingested, skipping
+2026-10-04T10:41:44.021+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16349973331 - already ingested, skipping
+2026-10-04T10:41:49.336+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16359379507 - already ingested, skipping
+2026-10-04T10:41:49.454+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355650123 - already ingested, skipping
+2026-10-04T10:41:49.533+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355522738 - already ingested, skipping
+2026-10-04T10:41:49.619+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355272931 - already ingested, skipping
+2026-10-04T10:41:49.722+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16349158240 - already ingested, skipping
+2026-10-04T10:43:31.671+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.github.GitHubClient        : Polled 30 event(s) from spring-projects/spring-boot
+2026-10-04T10:43:31.771+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362897810 (ForkEvent) to queue
+2026-10-04T10:43:31.811+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362813603 (ForkEvent) to queue
+2026-10-04T10:43:31.832+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362200122 (ForkEvent) to queue
+2026-10-04T10:43:31.865+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16362190125 (ForkEvent) to queue
+2026-10-04T10:43:31.932+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16361616344 (ForkEvent) to queue
+2026-10-04T10:43:31.965+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16361190603 (ForkEvent) to queue
+2026-10-04T10:43:31.997+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16360597963 (ForkEvent) to queue
+2026-10-04T10:43:32.034+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359680416 (ForkEvent) to queue
+2026-10-04T10:43:32.147+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359379507 (ForkEvent) to queue
+2026-10-04T10:43:32.182+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16359116831 (ForkEvent) to queue
+2026-10-04T10:43:32.209+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358875790 (ForkEvent) to queue
+2026-10-04T10:43:32.230+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358800018 (ForkEvent) to queue
+2026-10-04T10:43:32.265+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358628021 (ForkEvent) to queue
+2026-10-04T10:43:32.296+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358612326 (ForkEvent) to queue
+2026-10-04T10:43:32.338+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16358307679 (ForkEvent) to queue
+2026-10-04T10:43:32.389+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16357307627 (WatchEvent) to queue
+2026-10-04T10:43:32.419+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356754183 (ForkEvent) to queue
+2026-10-04T10:43:32.449+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356687713 (ForkEvent) to queue
+2026-10-04T10:43:32.481+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16356576654 (ForkEvent) to queue
+2026-10-04T10:43:32.512+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355794939 (ForkEvent) to queue
+2026-10-04T10:43:32.545+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355650123 (ForkEvent) to queue
+2026-10-04T10:43:32.560+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355522738 (ForkEvent) to queue
+2026-10-04T10:43:32.598+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16355272931 (ForkEvent) to queue
+2026-10-04T10:43:32.647+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16354627158 (ForkEvent) to queue
+2026-10-04T10:43:32.687+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16353965382 (ForkEvent) to queue
+2026-10-04T10:43:32.714+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16353827573 (ForkEvent) to queue
+2026-10-04T10:43:32.752+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16352523704 (ForkEvent) to queue
+2026-10-04T10:43:32.781+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349973331 (IssuesEvent) to queue
+2026-10-04T10:43:32.813+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349610999 (PullRequestEvent) to queue
+2026-10-04T10:43:32.832+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.queue.SqsProducerService   : Published event 16349557107 (PullRequestEvent) to queue
+2026-10-04T10:43:35.331+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16359379507 - already ingested, skipping
+2026-10-04T10:43:35.399+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355650123 - already ingested, skipping
+2026-10-04T10:43:35.480+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16354627158 - already ingested, skipping
+2026-10-04T10:43:35.563+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16349973331 - already ingested, skipping
+2026-10-04T10:43:40.812+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16362200122 - already ingested, skipping
+2026-10-04T10:43:40.925+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16361616344 - already ingested, skipping
+2026-10-04T10:43:40.981+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16359680416 - already ingested, skipping
+2026-10-04T10:43:41.082+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358612326 - already ingested, skipping
+2026-10-04T10:43:41.151+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358307679 - already ingested, skipping
+2026-10-04T10:43:41.231+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16356687713 - already ingested, skipping
+2026-10-04T10:43:41.348+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16356576654 - already ingested, skipping
+2026-10-04T10:43:41.482+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16353965382 - already ingested, skipping
+2026-10-04T10:43:41.585+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16349610999 - already ingested, skipping
+2026-10-04T10:43:41.692+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16349557107 - already ingested, skipping
+2026-10-04T10:43:46.952+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16362813603 - already ingested, skipping
+2026-10-04T10:43:47.046+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16360597963 - already ingested, skipping
+2026-10-04T10:43:47.133+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16359116831 - already ingested, skipping
+2026-10-04T10:43:47.232+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355794939 - already ingested, skipping
+2026-10-04T10:43:47.317+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16352523704 - already ingested, skipping
+2026-10-04T10:43:52.566+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16362190125 - already ingested, skipping
+2026-10-04T10:43:52.717+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16361190603 - already ingested, skipping
+2026-10-04T10:43:52.799+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358628021 - already ingested, skipping
+2026-10-04T10:43:52.883+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16356754183 - already ingested, skipping
+2026-10-04T10:43:52.973+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355272931 - already ingested, skipping
+2026-10-04T10:43:58.221+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358875790 - already ingested, skipping
+2026-10-04T10:43:58.314+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16358800018 - already ingested, skipping
+2026-10-04T10:44:03.872+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16357307627 - already ingested, skipping
+2026-10-04T10:44:03.942+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16355522738 - already ingested, skipping
+2026-10-04T10:44:04.042+11:00  INFO 12132 --- [   scheduling-1] c.c.ingestion.storage.EventRepository    : Duplicate event 16353827573 - already ingested, skipping
